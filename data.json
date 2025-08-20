@@ -1,0 +1,25 @@
+{
+  "targetFolder": "* The Canopy/Branches",
+  "templateFile": "* The Canopy/Branches/tp--new-note.md",
+  "autoIncrement": true,
+  "addDatetimeId": false,
+  "textConfig": {
+    "commands": {
+      "createBough": "Graft bough 🌳",
+      "createBranch": "Extend branch 🌿",
+      "newOffshoot": "Sprout offshoot 🌱",
+      "logBranches": "Refresh canopy 🌲"
+    },
+    "modals": {
+      "default": "Name this note (ID: {branchId})",
+      "topLevel": "Graft a bough under the canopy ({branchId})",
+      "child": "Extend a new branch into the canopy ({branchId})",
+      "offshoot": "Sprout a new offshoot along the canopy ({branchId})"
+    },
+    "notices": {
+      "noActiveFile": "No active file found. Please open a note to create a {typeName}.",
+      "created": "Created branch note: {filename}",
+      "failed": "Failed to create branch note. See console."
+    }
+  }
+}

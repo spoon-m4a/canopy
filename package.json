@@ -1,0 +1,15 @@
+{
+  "name": "branch-plugin-v2",
+  "version": "2.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild main.ts --bundle --outfile=main.js --format=cjs --platform=node --external:obsidian --watch",
+    "build": "esbuild main.ts --bundle --outfile=main.js --format=cjs --platform=node --external:obsidian"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "obsidian": "latest"
+  }
+}
